@@ -139,13 +139,9 @@ ul li{
     font-size: 18px;
     padding: 20px 40px;
     width: fit-content;
-    transition-property: width;
-    transition-duration: 1s;
 }
 
-.login-button:hover {
-    width: 200px;
-}
+
 
 #learning-section>div:first-child {
     margin-bottom: 70px;
